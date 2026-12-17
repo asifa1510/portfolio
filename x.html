@@ -1,0 +1,915 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Asifa S | TU Delft Research Portfolio</title>
+
+<style>
+:root {
+    --navy: #14283e;
+    --blue: #0076a8;
+    --light: #eef5f9;
+    --text: #263442;
+    --muted: #64748b;
+    --border: #dce4eb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f5f7fa;
+    color: var(--text);
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+header {
+    background: var(--navy);
+    color: white;
+    padding: 55px 24px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #a9d9ed;
+}
+
+h1 {
+    font-size: 44px;
+    margin: 8px 0;
+    line-height: 1.2;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #d6e6f1;
+}
+
+.position {
+    border-top: 1px solid #476074;
+    margin-top: 24px;
+    padding-top: 20px;
+}
+
+nav {
+    background: white;
+    border-bottom: 1px solid var(--border);
+    padding: 14px 24px;
+}
+
+nav a {
+    display: inline-block;
+    margin: 5px 22px 5px 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+a {
+    color: var(--blue);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+header a {
+    color: #b9e5ff;
+}
+
+main {
+    padding: 30px 24px;
+}
+
+section {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 28px;
+    margin-bottom: 24px;
+    scroll-margin-top: 20px;
+}
+
+h2 {
+    color: var(--navy);
+    font-size: 23px;
+    margin: 0 0 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--blue);
+}
+
+.number {
+    color: var(--blue);
+    margin-right: 10px;
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin: 25px 0;
+}
+
+.metric {
+    background: var(--light);
+    border-radius: 8px;
+    padding: 18px;
+}
+
+.metric strong {
+    display: block;
+    color: var(--blue);
+    font-size: 25px;
+}
+
+.metric span {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.profile-item {
+    border-bottom: 1px solid var(--border);
+    padding: 8px 0 15px;
+}
+
+.profile-item strong {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th {
+    background: var(--navy);
+    color: white;
+    text-align: left;
+    padding: 13px;
+}
+
+td {
+    padding: 14px;
+    vertical-align: top;
+    border-bottom: 1px solid var(--border);
+}
+
+td:first-child {
+    font-weight: 600;
+    width: 25%;
+}
+
+td:last-child {
+    width: 22%;
+}
+
+tr:nth-child(even) td {
+    background: #f8fafc;
+}
+
+.note {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 16px;
+}
+
+.highlight {
+    background: var(--light);
+    border-left: 4px solid var(--blue);
+    padding: 18px 20px;
+    margin: 20px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 28px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+@media(max-width: 700px) {
+    h1 {
+        font-size: 34px;
+    }
+
+    .metrics {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    table {
+        min-width: 600px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+
+    <div class="eyebrow">
+        Research Portfolio | Doctoral Application
+    </div>
+
+    <h1>Asifa S.</h1>
+
+    <div class="subtitle">
+        Scientific Machine Learning · Agentic AI ·
+        Intelligent Systems
+    </div>
+
+    <div class="position">
+        <strong>
+            PhD Position: Multi-Agent Systems for
+            Human-Building Coordination
+        </strong>
+        <br>
+        TU Delft · Vacancy 4169 · Dr Ranjith Soman
+    </div>
+
+    <p>
+        <a href="index.html">Main Research Portfolio</a>
+        &nbsp; | &nbsp;
+        <a href="https://github.com/asifa1510">
+            GitHub
+        </a>
+    </p>
+
+</div>
+</header>
+
+<nav>
+<div class="container">
+    <a href="#profile">01. Profile</a>
+    <a href="#motivation">02. Motivation</a>
+    <a href="#skills">03. Technical Skills</a>
+    <a href="#fit">04. Experience and Fit</a>
+    <a href="#work">05. Selected Work and Code</a>
+</div>
+</nav>
+
+<main class="container">
+
+<!-- SECTION 1: PROFILE -->
+
+<section id="profile">
+
+<h2><span class="number">01</span>Profile</h2>
+
+<div class="profile-grid">
+
+    <div class="profile-item">
+        <strong>Master's Degree</strong>
+        Five-year Integrated M.Tech
+    </div>
+
+    <div class="profile-item">
+        <strong>Discipline</strong>
+        Software Engineering
+    </div>
+
+    <div class="profile-item">
+        <strong>University</strong>
+        Vellore Institute of Technology, Chennai, India
+    </div>
+
+    <div class="profile-item">
+        <strong>Current CGPA</strong>
+        8.82 / 10
+    </div>
+
+    <div class="profile-item">
+        <strong>Expected Graduation</strong>
+        July 2027
+    </div>
+
+    <div class="profile-item">
+        <strong>Earliest Starting Date</strong>
+        Following graduation, subject to confirmation
+    </div>
+
+    <div class="profile-item">
+        <strong>Master's Thesis Title</strong>
+        [Insert official thesis title or current status]
+    </div>
+
+    <div class="profile-item">
+        <strong>Research Interests</strong>
+        Physics-informed learning, agentic AI,
+        interpretable modelling and intelligent systems
+    </div>
+
+</div>
+
+<div class="metrics">
+
+    <div class="metric">
+        <strong>37 / 4500+</strong>
+        <span>NUS IRIS research selection</span>
+    </div>
+
+    <div class="metric">
+        <strong>43.4%</strong>
+        <span>Lower test RMSE at NUS</span>
+    </div>
+
+    <div class="metric">
+        <strong>17.6%</strong>
+        <span>Lower out-of-distribution RMSE</span>
+    </div>
+
+    <div class="metric">
+        <strong>IEEE</strong>
+        <span>Best Paper Award, RFCoN 2025</span>
+    </div>
+
+</div>
+
+<p class="note">
+    NUS error reductions are relative to the global
+    symbolic-law baseline.
+</p>
+
+<p>
+    My research experience spans scientific machine
+    learning at the National University of Singapore,
+    human-centred AI development associated with
+    Nanyang Technological University, and independent
+    intelligent systems research.
+</p>
+
+</section>
+
+<!-- SECTION 2: MOTIVATION -->
+
+<section id="motivation">
+
+<h2><span class="number">02</span>Motivation</h2>
+
+<p>
+    My research at NUS introduced me to the challenge
+    of learning interpretable representations of
+    physical systems. I now want to investigate how
+    such representations can support decisions when
+    physical constraints and human preferences interact.
+</p>
+
+<p>
+    Buildings provide a compelling research environment
+    because energy efficiency, thermal comfort, air
+    quality and occupant preferences cannot always
+    be optimised independently.
+</p>
+
+<div class="highlight">
+    <strong>A research question I would like to explore</strong>
+
+    <p>
+        Can disagreements between specialised building
+        agents reveal uncertainty, conflicting occupant
+        preferences or limitations in predictive models,
+        rather than simply being treated as conflicts
+        to eliminate?
+    </p>
+</div>
+
+<p>
+    I am interested in combining physics-informed
+    prediction, agentic reasoning and explainable
+    recommendations to support shared human-building
+    decisions. The opportunity to evaluate these ideas
+    in real buildings makes this doctoral project
+    particularly attractive to me.
+</p>
+
+</section>
+
+<!-- SECTION 3: TECHNICAL SKILLS -->
+
+<section id="skills">
+
+<h2><span class="number">03</span>Technical Skills</h2>
+
+<div class="table-wrapper">
+<table>
+
+<thead>
+<tr>
+    <th>Language, Framework or Tool</th>
+    <th>Past Project and Application</th>
+    <th>Evidence</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+    <td>Python, PyTorch</td>
+    <td>
+        NUS reactor modelling: implemented physics-informed
+        temporal learning using Mamba state-space architectures.
+    </td>
+    <td><a href="index.html#research">Research overview</a></td>
+</tr>
+
+<tr>
+    <td>Scikit-learn, Gaussian Mixture Models</td>
+    <td>
+        NUS research: clustered learned temporal embeddings
+        to identify eight unlabelled operating regimes.
+    </td>
+    <td><a href="index.html#research">Research results</a></td>
+</tr>
+
+<tr>
+    <td>NumPy, SciPy, Numerical Modelling</td>
+    <td>
+        NUS research: constructed and analysed
+        physics-consistent nonlinear reactor trajectories.
+    </td>
+    <td><a href="index.html#research">Research framework</a></td>
+</tr>
+
+<tr>
+    <td>Symbolic Regression</td>
+    <td>
+        NUS research: derived interpretable local
+        dynamical relationships conditioned on
+        discovered operating regimes.
+    </td>
+    <td><a href="index.html#research">Research results</a></td>
+</tr>
+
+<tr>
+    <td>Reinforcement Learning, PPO</td>
+    <td>
+        Aviation safety research: explored weather-aware
+        route optimisation using reinforcement learning.
+    </td>
+    <td>
+        <a href="https://ieeexplore.ieee.org/document/11085355">
+            Publication
+        </a>
+    </td>
+</tr>
+
+<tr>
+    <td>LLMs, RAG, Semantic Retrieval</td>
+    <td>
+        MemoGPT: implemented document ingestion,
+        semantic retrieval, persistent memory
+        and tool-supported interaction.
+    </td>
+    <td>
+        <a href="https://github.com/asifa1510?tab=repositories">
+            Repositories
+        </a>
+    </td>
+</tr>
+
+<tr>
+    <td>React, TypeScript, REST APIs</td>
+    <td>
+        AIView: developed interactive competency
+        dashboards, performance comparisons and
+        assessment interfaces.
+    </td>
+    <td><a href="index.html#experience">Experience overview</a></td>
+</tr>
+
+<tr>
+    <td>OpenCV, Deep Learning</td>
+    <td>
+        Surgical research: investigated visual
+        segmentation, temporal features and
+        uncertainty estimation.
+    </td>
+    <td><a href="index.html#research">Visual results</a></td>
+</tr>
+
+<tr>
+    <td>ESP32, Embedded Programming</td>
+    <td>
+        Neuro-Assist and AccidentIoT: integrated
+        wearable sensing, motion monitoring and
+        embedded hardware.
+    </td>
+    <td><a href="index.html#projects">Prototype evidence</a></td>
+</tr>
+
+<tr>
+    <td>Git, GitHub</td>
+    <td>
+        Independent software projects and research
+        portfolio development using version-controlled
+        repositories.
+    </td>
+    <td>
+        <a href="https://github.com/asifa1510">
+            GitHub profile
+        </a>
+    </td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+</section>
+
+<!-- SECTION 4: EXPERIENCE AND FIT -->
+
+<section id="fit">
+
+<h2><span class="number">04</span>Experience and Fit</h2>
+
+<div class="table-wrapper">
+<table>
+
+<thead>
+<tr>
+    <th>Requirement or Research Activity</th>
+    <th>Experience and Individual Contribution</th>
+    <th>Evidence</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+    <td>Physics-informed machine learning</td>
+    <td>
+        Developed physics-informed temporal models
+        for nonlinear reactor dynamics, integrating
+        physical features with learned representations.
+    </td>
+    <td><a href="index.html#research">NUS research</a></td>
+</tr>
+
+<tr>
+    <td>Physics-based simulation</td>
+    <td>
+        Constructed a physics-consistent dataset
+        containing 396,220 observations across
+        220 reactor trajectories.
+    </td>
+    <td><a href="index.html#research">NUS framework</a></td>
+</tr>
+
+<tr>
+    <td>Predictive modelling</td>
+    <td>
+        Evaluated Mamba-based temporal models
+        across test and out-of-distribution conditions,
+        reducing errors relative to the global
+        symbolic-law baseline.
+    </td>
+    <td><a href="index.html#research">Quantitative results</a></td>
+</tr>
+
+<tr>
+    <td>Agentic AI</td>
+    <td>
+        Developed MemoGPT to explore persistent
+        memory, knowledge retrieval and
+        tool-supported reasoning workflows.
+    </td>
+    <td>
+        <a href="https://github.com/asifa1510?tab=repositories">
+            GitHub
+        </a>
+    </td>
+</tr>
+
+<tr>
+    <td>Reinforcement learning</td>
+    <td>
+        Explored PPO-based route optimisation
+        for weather-aware aviation decision support.
+    </td>
+    <td>
+        <a href="https://ieeexplore.ieee.org/document/11085355">
+            IEEE paper
+        </a>
+    </td>
+</tr>
+
+<tr>
+    <td>Explainable AI</td>
+    <td>
+        Combined latent regime discovery and
+        symbolic regression to investigate
+        interpretable physical relationships.
+    </td>
+    <td><a href="index.html#research">NUS research</a></td>
+</tr>
+
+<tr>
+    <td>Human-centred AI</td>
+    <td>
+        Developed AIView interfaces presenting
+        competency assessments, behavioural analytics
+        and structured feedback to users.
+    </td>
+    <td><a href="index.html#experience">NTU collaboration</a></td>
+</tr>
+
+<tr>
+    <td>Software prototyping</td>
+    <td>
+        Implemented interactive dashboards,
+        API integrations and intelligent
+        information-processing workflows.
+    </td>
+    <td><a href="index.html#projects">Engineering projects</a></td>
+</tr>
+
+<tr>
+    <td>Hardware-software integration</td>
+    <td>
+        Led development of an offline assistive
+        prototype integrating wearable sensors,
+        embedded processing and smart glasses.
+    </td>
+    <td><a href="index.html#projects">Neuro-Assist</a></td>
+</tr>
+
+<tr>
+    <td>Environmental and structural sensing</td>
+    <td>
+        Developed transferable sensor-integration
+        experience through embedded motion-monitoring
+        prototypes; no direct structural sensing
+        research experience.
+    </td>
+    <td><a href="index.html#projects">AccidentIoT</a></td>
+</tr>
+
+<tr>
+    <td>Experimental research</td>
+    <td>
+        Conducted baseline comparisons, representation
+        analysis and out-of-distribution evaluation
+        during scientific machine learning research.
+    </td>
+    <td><a href="index.html#research">NUS results</a></td>
+</tr>
+
+<tr>
+    <td>International collaboration</td>
+    <td>
+        Conducted research at NUS and contributed
+        to AIView development associated with NTU,
+        working across disciplinary and institutional contexts.
+    </td>
+    <td><a href="index.html#experience">Research experience</a></td>
+</tr>
+
+<tr>
+    <td>Multi-agent coordination</td>
+    <td>
+        No direct multi-agent coordination research
+        yet. Agentic AI and reinforcement learning
+        provide transferable foundations.
+    </td>
+    <td>Development area</td>
+</tr>
+
+<tr>
+    <td>Semantic knowledge graphs</td>
+    <td>
+        Experience with semantic retrieval and
+        structured knowledge storage; formal knowledge
+        graph modelling remains a development area.
+    </td>
+    <td>Development area</td>
+</tr>
+
+<tr>
+    <td>Building science and cognitive digital twins</td>
+    <td>
+        No direct building-science research yet.
+        Interested in transferring physics-informed
+        modelling to building dynamics and
+        human-building coordination.
+    </td>
+    <td>Development area</td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+</section>
+
+<!-- SECTION 5: SELECTED WORK AND CODE -->
+
+<section id="work">
+
+<h2><span class="number">05</span>Selected Work and Code</h2>
+
+<div class="table-wrapper">
+<table>
+
+<thead>
+<tr>
+    <th>Project or Publication</th>
+    <th>Individual Contribution</th>
+    <th>Link to Work or Code</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+    <td>
+        Physics-Informed Hidden Regime Discovery
+        <br><small>NUS IRIS, 2026</small>
+    </td>
+    <td>
+        Developed the temporal modelling, regime
+        discovery and symbolic regression pipeline;
+        evaluated generalisation across nonlinear
+        reactor trajectories.
+    </td>
+    <td>
+        <a href="index.html#research">
+            Framework and results
+        </a>
+    </td>
+</tr>
+
+<tr>
+    <td>MemoGPT</td>
+    <td>
+        Developed a retrieval-augmented assistant
+        with semantic search, persistent memory
+        and context-aware interaction.
+    </td>
+    <td>
+        <a href="https://github.com/asifa1510?tab=repositories">
+            GitHub repositories
+        </a>
+    </td>
+</tr>
+
+<tr>
+    <td>
+        Lightning-Strike Risk Prediction
+        <br><small>IEEE RFCoN 2025 — Best Paper</small>
+    </td>
+    <td>
+        Contributed temporal risk modelling,
+        weather-aware decision support and
+        reinforcement-learning-based route optimisation.
+    </td>
+    <td>
+        <a href="https://ieeexplore.ieee.org/document/11085355">
+            IEEE publication
+        </a>
+    </td>
+</tr>
+
+<tr>
+    <td>
+        AIView
+        <br><small>NTU-associated collaboration</small>
+    </td>
+    <td>
+        Developed competency-analysis dashboards,
+        assessment visualisations, historical comparisons
+        and user-facing feedback interfaces.
+    </td>
+    <td>
+        <a href="index.html#experience">
+            Contribution summary
+        </a>
+    </td>
+</tr>
+
+<tr>
+    <td>Neuro-Assist</td>
+    <td>
+        Led collaborative development of an
+        offline assistive system integrating wearable
+        sensing, communication support and smart glasses.
+    </td>
+    <td>
+        <a href="index.html#projects">
+            Prototype evidence
+        </a>
+    </td>
+</tr>
+
+<tr>
+    <td>AccidentIoT</td>
+    <td>
+        Contributed embedded sensing and monitoring
+        functionality for wearable and vehicle-mounted
+        accident detection prototypes.
+    </td>
+    <td>
+        <a href="index.html#projects">
+            Hardware evidence
+        </a>
+    </td>
+</tr>
+
+<tr>
+    <td>
+        DiffQuantumQR
+        <br><small>IEEE IConSCEPT 2025</small>
+    </td>
+    <td>
+        Investigated diffusion-guided purification,
+        quantum-inspired representations and contrastive
+        learning for adversarially robust classification.
+    </td>
+    <td>
+        <a href="https://doi.org/10.1109/IConSCEPT66142.2025.11436838">
+            Publication
+        </a>
+    </td>
+</tr>
+
+<tr>
+    <td>Eye-Gaze Assistive Communication</td>
+    <td>
+        Contributed computer-vision-based eye tracking
+        and hands-free communication interfaces
+        for accessibility-oriented interaction.
+    </td>
+    <td>
+        <a href="index.html#projects">
+            Project and repository
+        </a>
+    </td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+<p class="note">
+    Research summaries, framework illustrations,
+    experimental results and prototype photographs
+    are provided through my main research portfolio.
+    Public code is available through my GitHub profile.
+    Project-specific code is linked where available
+    and appropriate for public sharing.
+</p>
+
+</section>
+
+</main>
+
+<footer>
+    Asifa S. | Research Portfolio | TU Delft Vacancy 4169
+    <br>
+    December 2026
+    <br>
+    <a href="index.html">Main Portfolio</a>
+    &nbsp; | &nbsp;
+    <a href="https://github.com/asifa1510">GitHub</a>
+</footer>
+
+</body>
+</html>
